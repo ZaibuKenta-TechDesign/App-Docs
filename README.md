@@ -26,6 +26,8 @@
   * [`02_apps/01_Ichibiyori/02_DBSpec.md`](./02_apps/01_Ichibiyori/02_DBSpec.md) — DB設計・テーブル定義書
   * [`02_apps/01_Ichibiyori/03_BackTestSpec.md`](./02_apps/01_Ichibiyori/03_BackTestSpec.md) — バックエンド テスト仕様書
   * [`02_apps/01_Ichibiyori/04_FrontTestSpec.md`](./02_apps/01_Ichibiyori/04_FrontTestSpec.md) — フロントエンド テスト仕様書
+  * [`02_apps/01_Ichibiyori/06_BackendSpec.md`](./02_apps/01_Ichibiyori/06_BackendSpec.md) — API・認証・データ公開範囲の機能仕様
+  * [`02_apps/01_Ichibiyori/07_FrontendSpec.md`](./02_apps/01_Ichibiyori/07_FrontendSpec.md) — 画面構成・画面遷移・フロントエンド機能仕様
 
 ---
 
